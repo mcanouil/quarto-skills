@@ -1,0 +1,8 @@
+{
+  "name": "quarto-skills",
+  "description": "Skills for writing Quarto documents, Lua shortcodes and filters, and Quarto extensions.",
+  "version": "0.1.0",
+  "author": { "name": "Mickaël Canouil", "url": "https://github.com/mcanouil" },
+  "license": "MIT",
+  "repository": "https://github.com/mcanouil/quarto-skills"
+}

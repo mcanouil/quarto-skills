@@ -1,0 +1,15 @@
+{
+  "name": "quarto-skills",
+  "owner": {
+    "name": "Mickaël Canouil",
+    "url": "https://github.com/mcanouil"
+  },
+  "plugins": [
+    {
+      "name": "quarto-skills",
+      "source": "./",
+      "description": "Skills for writing Quarto documents, Lua shortcodes and filters, and Quarto extensions."
+    }
+  ],
+  "description": "Skills for writing Quarto documents, Lua shortcodes and filters, and Quarto extensions."
+}
