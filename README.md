@@ -23,4 +23,4 @@ Its licence is in `skills/quarto-authoring/LICENSE`.
 
 ## Licence
 
-MIT.
+[MIT](https://github.com/mcanouil/quarto-skills?tab=MIT-1-ov-file#readme).
